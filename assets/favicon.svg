@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="faviconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#14b8a6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="45" fill="url(#faviconGradient)"/>
+  <!-- Letter P -->
+  <path d="M40 65 V35 Q40 28 48 28 L55 28 Q65 28 65 40 Q65 52 55 52 L48 52 L48 65 Z" 
+        fill="white" stroke="white" stroke-width="1.5"/>
+  <!-- Dot accent -->
+  <circle cx="70" cy="30" r="5" fill="white" opacity="0.4"/>
+</svg>

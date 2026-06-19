@@ -1,0 +1,81 @@
+{
+  "date": "2026-06-19",
+  "generated_at": "2026-06-19T16:45:49.173340",
+  "categories": {
+    "us": {
+      "name": "US",
+      "stories": [
+        {
+          "title": "Federal Reserve Announces Interest Rate Decision",
+          "source": "Reuters"
+        },
+        {
+          "title": "Supreme Court Rules on Major Healthcare Case",
+          "source": "Associated Press"
+        },
+        {
+          "title": "Congress Passes Infrastructure Investment Bill",
+          "source": "The Hill"
+        },
+        {
+          "title": "Economic Growth Exceeds Expectations in Q2",
+          "source": "Bloomberg"
+        },
+        {
+          "title": "New Climate Policy Framework Unveiled",
+          "source": "Washington Post"
+        }
+      ]
+    },
+    "tech": {
+      "name": "TECH",
+      "stories": [
+        {
+          "title": "Major Tech Companies Report Record Earnings",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Breakthrough in Quantum Computing Announced",
+          "source": "Wired"
+        },
+        {
+          "title": "New Cybersecurity Standards Released for Cloud Services",
+          "source": "ZDNet"
+        },
+        {
+          "title": "Semiconductor Industry Sees Major Expansion Plans",
+          "source": "The Verge"
+        },
+        {
+          "title": "5G Network Deployment Reaches New Milestone",
+          "source": "Ars Technica"
+        }
+      ]
+    },
+    "ai": {
+      "name": "AI",
+      "stories": [
+        {
+          "title": "My Top 5 Artificial Intelligence (AI) Stocks to Buy Right Now",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "Derbyshire Police Officer Investigated Over AI-Generated Evidence",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Dozens Walk Out as Google Boss Pichai Addresses Stanford Graduates",
+          "source": "BBC"
+        },
+        {
+          "title": "Report: Seattle Using AI to Route Certain 911 Calls",
+          "source": "GeekWire"
+        },
+        {
+          "title": "Strategic Change Management in the Age of Generative AI",
+          "source": "Reuters"
+        }
+      ]
+    }
+  }
+}

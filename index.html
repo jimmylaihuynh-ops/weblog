@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PatronixTech - Leading AI & Technology Innovation. Daily briefings on US news, Tech, and AI developments.">
+    <meta name="keywords" content="AI, Technology, News, Innovation, Software, Product Strategy">
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+    <title>PatronixTech | AI, Software & Technology Innovation</title>
+    <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-brand">
+                <img class="brand-mark" src="/assets/patronix-logo.svg" alt="PatronixTech logo">
+                <span class="brand-name">PatronixTech</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#briefs">Daily Briefs</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="btn btn-primary btn-sm">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+
+        <!-- Hero Section -->
+        <header id="home" class="hero">
+            <div class="hero-content">
+                <div class="brand-intro">
+                    <img class="brand-mark-large" src="/assets/patronix-logo.svg" alt="PatronixTech logo">
+                    <p class="eyebrow">Welcome to PatronixTech</p>
+                </div>
+                <h1>Designing Thoughtful AI & Software Experiences</h1>
+                <p class="lead">
+                    We help modern teams turn emerging technology into useful products, 
+                    sharper workflows, and stories worth sharing. Stay informed with our 
+                    curated daily briefs on US news, Technology, and AI developments.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#briefs">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                        Read Today's Briefs
+                    </a>
+                    <a class="btn btn-secondary" href="#services">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                        </svg>
+                        Our Services
+                    </a>
+                </div>
+                <div class="trust-badges">
+                    <div class="badge">
+                        <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                        </svg>
+                        <span>Daily Updates</span>
+                    </div>
+                    <div class="badge">
+                        <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                        <span>Trusted Sources</span>
+                    </div>
+                    <div class="badge">
+                        <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                        <span>Global Coverage</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <div class="card-icon">🤖</div>
+                    <h3>AI Innovation</h3>
+                    <p>Cutting-edge insights</p>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-icon">📊</div>
+                    <h3>Data Analytics</h3>
+                    <p>Actionable intelligence</p>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-icon">🚀</div>
+                    <h3>Tech Trends</h3>
+                    <p>Future-focused analysis</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-count="500">0</div>
+                    <div class="stat-label">Daily Readers</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="15">0</div>
+                    <div class="stat-label">News Categories</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="365">0</div>
+                    <div class="stat-label">Days of Briefs</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="100">0%</div>
+                    <div class="stat-label">Free Access</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Daily Briefs Section -->
+        <section id="briefs" class="briefs-section">
+            <div class="section-header">
+                <p class="eyebrow">Stay Informed</p>
+                <h2>Today's Daily Briefs</h2>
+                <p class="section-subtitle">Curated top 5 stories from US News, Technology, and AI</p>
+            </div>
+            
+            <div class="brief-tabs">
+                <button class="tab-btn active" data-category="all">All News</button>
+                <button class="tab-btn" data-category="us">US News</button>
+                <button class="tab-btn" data-category="tech">Technology</button>
+                <button class="tab-btn" data-category="ai">AI News</button>
+            </div>
+
+            <div class="briefs-grid">
+                <!-- US News Category -->
+                <div class="brief-card" data-category="us">
+                    <div class="brief-header">
+                        <div class="category-badge us-badge">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 21h18M5 21V7l8-4 8 4v14M8 21v-9a4 4 0 0 1 4-4v0a4 4 0 0 1 4 4v9"></path>
+                            </svg>
+                            US News
+                        </div>
+                        <span class="date-badge">Today</span>
+                    </div>
+                    <h3>Top 5 US Stories</h3>
+                    <ol class="news-list">
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">1</span>
+                                <div class="news-content">
+                                    <h4>Federal Reserve Announces Interest Rate Decision</h4>
+                                    <p class="news-source">Source: Reuters</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">2</span>
+                                <div class="news-content">
+                                    <h4>Supreme Court Rules on Major Healthcare Case</h4>
+                                    <p class="news-source">Source: Associated Press</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">3</span>
+                                <div class="news-content">
+                                    <h4>Congress Passes Infrastructure Investment Bill</h4>
+                                    <p class="news-source">Source: The Hill</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">4</span>
+                                <div class="news-content">
+                                    <h4>Economic Growth Exceeds Expectations in Q2</h4>
+                                    <p class="news-source">Source: Bloomberg</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">5</span>
+                                <div class="news-content">
+                                    <h4>New Climate Policy Framework Unveiled</h4>
+                                    <p class="news-source">Source: Washington Post</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ol>
+                    <a href="#" class="read-more">Read Full Brief →</a>
+                </div>
+
+                <!-- Technology Category -->
+                <div class="brief-card featured" data-category="tech">
+                    <div class="brief-header">
+                        <div class="category-badge tech-badge">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect>
+                                <rect x="9" y="9" width="6" height="6"></rect>
+                                <line x1="9" y1="1" x2="9" y2="4"></line>
+                                <line x1="15" y1="1" x2="15" y2="4"></line>
+                                <line x1="9" y1="20" x2="9" y2="23"></line>
+                                <line x1="15" y1="20" x2="15" y2="23"></line>
+                                <line x1="20" y1="9" x2="23" y2="9"></line>
+                                <line x1="20" y1="14" x2="23" y2="14"></line>
+                                <line x1="1" y1="9" x2="4" y2="9"></line>
+                                <line x1="1" y1="14" x2="4" y2="14"></line>
+                            </svg>
+                            Technology
+                        </div>
+                        <span class="date-badge">Today</span>
+                    </div>
+                    <h3>Top 5 Tech Stories</h3>
+                    <ol class="news-list">
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">1</span>
+                                <div class="news-content">
+                                    <h4>Major Tech Companies Report Record Earnings</h4>
+                                    <p class="news-source">Source: TechCrunch</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">2</span>
+                                <div class="news-content">
+                                    <h4>Breakthrough in Quantum Computing Announced</h4>
+                                    <p class="news-source">Source: Wired</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">3</span>
+                                <div class="news-content">
+                                    <h4>New Cybersecurity Standards Released for Cloud Services</h4>
+                                    <p class="news-source">Source: ZDNet</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">4</span>
+                                <div class="news-content">
+                                    <h4>Semiconductor Industry Sees Major Expansion Plans</h4>
+                                    <p class="news-source">Source: The Verge</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">5</span>
+                                <div class="news-content">
+                                    <h4>5G Network Deployment Reaches New Milestone</h4>
+                                    <p class="news-source">Source: Ars Technica</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ol>
+                    <a href="#" class="read-more">Read Full Brief →</a>
+                </div>
+
+                <!-- AI News Category -->
+                <div class="brief-card" data-category="ai">
+                    <div class="brief-header">
+                        <div class="category-badge ai-badge">
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2a2 2 0 0 1 2 2c0 .74-.4 1.39-1 1.73V7h1a7 7 0 0 1 7 7h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1v1a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1H2a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h1v-1a7 7 0 0 1 7-7h1V5.73c-.6-.34-1-.99-1-1.73a2 2 0 0 1 2-2z"></path>
+                                <path d="M9 12h.01"></path>
+                                <path d="M15 12h.01"></path>
+                                <path d="M10 16c.5.5 2 .5 2.5 0"></path>
+                            </svg>
+                            AI News
+                        </div>
+                        <span class="date-badge">Today</span>
+                    </div>
+                    <h3>Top 5 AI Stories</h3>
+                    <ol class="news-list">
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">1</span>
+                                <div class="news-content">
+                                    <h4>My Top 5 Artificial Intelligence (AI) Stocks to Buy Right Now</h4>
+                                    <p class="news-source">Source: The Motley Fool</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">2</span>
+                                <div class="news-content">
+                                    <h4>Derbyshire Police Officer Investigated Over AI-Generated 'Evidential Material'</h4>
+                                    <p class="news-source">Source: The Guardian</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">3</span>
+                                <div class="news-content">
+                                    <h4>Dozens Walk Out as Google Boss Pichai Addresses Stanford Graduates</h4>
+                                    <p class="news-source">Source: BBC</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">4</span>
+                                <div class="news-content">
+                                    <h4>Report: Seattle Using AI to Route Certain 911 Calls — Without Caller Knowledge</h4>
+                                    <p class="news-source">Source: GeekWire</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="news-item">
+                                <span class="news-number">5</span>
+                                <div class="news-content">
+                                    <h4>Strategic Change Management in the Age of Generative AI</h4>
+                                    <p class="news-source">Source: Reuters</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ol>
+                    <a href="#" class="read-more">Read Full Brief →</a>
+                </div>
+            </div>
+            
+            <div class="brief-summary">
+                <div class="summary-card">
+                    <h3>Daily Brief Summary</h3>
+                    <p>The day's stories point to continued momentum around AI deployment, infrastructure investment, and product adoption. Technology sectors show strong growth while regulatory frameworks continue to evolve.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="section-header">
+                <p class="eyebrow">What We Offer</p>
+                <h2>Our Services</h2>
+                <p class="section-subtitle">Comprehensive solutions for modern technology challenges</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>AI Product Strategy</h3>
+                    <p>Transform your business with strategic AI implementation and product development guidance.</p>
+                    <ul class="service-features">
+                        <li>AI readiness assessment</li>
+                        <li>Product roadmap development</li>
+                        <li>Implementation planning</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Software Development</h3>
+                    <p>Custom software solutions built with modern technologies and best practices.</p>
+                    <ul class="service-features">
+                        <li>Full-stack development</li>
+                        <li>Cloud architecture</li>
+                        <li>API design & integration</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📈</div>
+                    <h3>Technical Consulting</h3>
+                    <p>Expert guidance on technology decisions, architecture, and digital transformation.</p>
+                    <ul class="service-features">
+                        <li>Technology audits</li>
+                        <li>System optimization</li>
+                        <li>Team training & mentorship</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📝</div>
+                    <h3>Content & Communication</h3>
+                    <p>Clear communication of complex technical concepts for stakeholders and users.</p>
+                    <ul class="service-features">
+                        <li>Technical documentation</li>
+                        <li>Developer relations</li>
+                        <li>Thought leadership content</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="eyebrow">About PatronixTech</p>
+                    <h2>We Make Complex Technology Feel Simple</h2>
+                    <p>PatronixTech blends product thinking, software craft, and a close watch on AI shifts to help teams move faster without losing clarity.</p>
+                    <p>Founded on the principle that technology should serve people, not the other way around, we've helped dozens of organizations navigate the complex landscape of modern software development and AI adoption.</p>
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <div class="stat-value">5+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="stat-value">50+</div>
+                            <div class="stat-label">Projects Delivered</div>
+                        </div>
+                        <div class="about-stat">
+                            <div class="stat-value">100%</div>
+                            <div class="stat-label">Client Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-card">
+                        <h3>Our Focus Areas</h3>
+                        <ul class="focus-list">
+                            <li>
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                                AI product strategy and implementation
+                            </li>
+                            <li>
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                                Modern web and software experiences
+                            </li>
+                            <li>
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                                Clear communication for technical ideas
+                            </li>
+                            <li>
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                                Data-driven decision making
+                            </li>
+                            <li>
+                                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                                Scalable architecture design
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <p class="eyebrow">Get In Touch</p>
+                    <h2>Let's Build Something Great Together</h2>
+                    <p>Ready to transform your technology strategy? We'd love to hear from you.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <span>hello@patronixtech.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>San Francisco, CA</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a topic</option>
+                            <option value="consulting">Consulting Inquiry</option>
+                            <option value="partnership">Partnership Opportunity</option>
+                            <option value="speaking">Speaking Engagement</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img class="brand-mark" src="/assets/patronix-logo.svg" alt="PatronixTech logo">
+                    <div class="footer-tagline">
+                        <h3>PatronixTech</h3>
+                        <p>Designing thoughtful AI and software experiences.</p>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#briefs">Daily Briefs</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#about">About</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Categories</h4>
+                        <ul>
+                            <li><a href="#briefs" data-filter="us">US News</a></li>
+                            <li><a href="#briefs" data-filter="tech">Technology</a></li>
+                            <li><a href="#briefs" data-filter="ai">AI News</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul class="social-links">
+                            <li><a href="#" aria-label="Twitter">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                                </svg>
+                            </a></li>
+                            <li><a href="#" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                            </a></li>
+                            <li><a href="#" aria-label="GitHub">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                                </svg>
+                            </a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PatronixTech. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="/src/main.js"></script>
+</body>
+</html>
