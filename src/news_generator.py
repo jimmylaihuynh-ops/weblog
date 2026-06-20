@@ -3,7 +3,7 @@
 PatronixTech Daily News Brief Generator
 
 Generates daily news briefs for US, Tech, and AI categories.
-Selects top 5 stories for each category.
+Selects top 6 stories for each category.
 """
 
 import json
@@ -42,7 +42,7 @@ NEWS_SOURCES = {
 }
 
 
-def get_top_stories(category: str, count: int = 5) -> list:
+def get_top_stories(category: str, count: int = 6) -> list:
     """Get top stories for a given category."""
     stories = NEWS_SOURCES.get(category, [])
     return stories[:count]
@@ -144,7 +144,7 @@ def generate_html_brief(brief: dict) -> str:
                 <p class="brief-date">{datetime.strptime(date_str, '%Y-%m-%d').strftime('%B %d, %Y')}</p>
                 <h1 style="font-size: clamp(2rem, 4vw, 3rem); margin: 16px 0;">Daily News Brief</h1>
                 <p style="color: #c8d2e2; font-size: 1.1rem; max-width: 600px; margin: 0 auto;">
-                    Curated top 5 stories from US News, Technology, and AI
+                    Curated top 6 stories from US News, Technology, and AI
                 </p>
             </header>
             
@@ -159,7 +159,7 @@ def generate_html_brief(brief: dict) -> str:
                             US News
                         </div>
                     </div>
-                    <h3>Top 5 US Stories</h3>
+                    <h3>Top 6 US Stories</h3>
                     <ol class="news-list">
                         {story_list_items(us_stories)}
                     </ol>
@@ -184,7 +184,7 @@ def generate_html_brief(brief: dict) -> str:
                             Technology
                         </div>
                     </div>
-                    <h3>Top 5 Tech Stories</h3>
+                    <h3>Top 6 Tech Stories</h3>
                     <ol class="news-list">
                         {story_list_items(tech_stories)}
                     </ol>
@@ -203,7 +203,7 @@ def generate_html_brief(brief: dict) -> str:
                             AI News
                         </div>
                     </div>
-                    <h3>Top 5 AI Stories</h3>
+                    <h3>Top 6 AI Stories</h3>
                     <ol class="news-list">
                         {story_list_items(ai_stories)}
                     </ol>
